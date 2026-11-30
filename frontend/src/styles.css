@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@import "tw-animate-css";
+
+@import "./shared/theme/styles/themes.css";
+
+@custom-variant dark (&:is(.dark *));
+
+html {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu",
+    "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+}
+
+body {
+  @apply m-0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50 box-border;
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) var(--muted);
+    @apply border-border outline-ring/50;
+  }
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  *::-webkit-scrollbar-track {
+    background: var(--muted);
+    border-radius: 9999px;
+  }
+  *::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 9999px;
+    border: 2px solid var(--muted);
+  }
+  *::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+  }
+  html {
+    @apply h-full;
+  }
+  body {
+    @apply bg-background text-foreground h-full overflow-hidden;
+    @apply bg-background text-foreground;
+  }
+  #app {
+    @apply h-full flex overflow-hidden;
+  }
+
+  @keyframes field-highlight {
+    0%,
+    100% {
+      outline: 2px solid transparent;
+      outline-offset: 2px;
+      border-radius: var(--radius);
+    }
+    20%,
+    80% {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 2px;
+      border-radius: var(--radius);
+    }
+  }
+
+  .animate-field-highlight {
+    animation: field-highlight 5s ease;
+  }
+
+  .before\:bg-\[image\:var\(--bg-image\)\]::before {
+    background-image: var(--bg-image);
+  }
+}

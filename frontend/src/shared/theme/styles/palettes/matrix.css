@@ -1,0 +1,79 @@
+@keyframes matrixRainDrift {
+  0% {
+    background-position:
+      0 0,
+      0 0,
+      0 0,
+      0 0,
+      0 0,
+      0 0;
+  }
+  100% {
+    background-position:
+      0 520px,
+      0 360px,
+      0 420px,
+      0 240px,
+      0 0,
+      0 6px;
+  }
+}
+
+@keyframes matrixGlowPulse {
+  0%,
+  100% {
+    filter: saturate(1) brightness(1);
+  }
+  50% {
+    filter: saturate(1.08) brightness(1.06);
+  }
+}
+
+.dark.matrix {
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+  --radius: 0rem;
+  --background: oklch(0.1 0.02 150);
+  --foreground: oklch(0.9 0.17 145);
+  --card: oklch(0.14 0.03 150);
+  --card-foreground: oklch(0.9 0.17 145);
+  --popover: oklch(0.14 0.03 150);
+  --popover-foreground: oklch(0.92 0.18 145);
+  --primary: oklch(0.86 0.23 145);
+  --primary-foreground: oklch(0.13 0.03 150);
+  --primary-muted-foreground: oklch(0.2 0.04 150);
+  --secondary: oklch(0.19 0.05 150);
+  --secondary-foreground: oklch(0.84 0.15 145);
+  --secondary-muted-foreground: oklch(0.72 0.11 145);
+  --muted: oklch(0.16 0.04 150);
+  --muted-foreground: oklch(0.67 0.09 145);
+  --accent: oklch(0.22 0.08 148);
+  --accent-foreground: oklch(0.93 0.18 145);
+  --destructive: oklch(0.704 0.191 22.216);
+  --destructive-foreground: oklch(0.98 0 0);
+  --destructive-muted-foreground: oklch(0.84 0.05 25);
+  --border: oklch(0.36 0.08 145 / 45%);
+  --input: oklch(0.31 0.07 145 / 55%);
+  --ring: oklch(0.78 0.21 145);
+  --chart-1: oklch(0.82 0.22 145);
+  --chart-2: oklch(0.75 0.18 170);
+  --chart-3: oklch(0.69 0.2 130);
+  --chart-4: oklch(0.63 0.16 105);
+  --chart-5: oklch(0.58 0.13 85);
+  --sidebar: oklch(0.125 0.025 150);
+  --sidebar-foreground: oklch(0.9 0.17 145);
+  --sidebar-primary: oklch(0.83 0.22 145);
+  --sidebar-primary-foreground: oklch(0.12 0.02 150);
+  --sidebar-accent: oklch(0.2 0.06 148);
+  --sidebar-accent-foreground: oklch(0.92 0.18 145);
+  --sidebar-border: oklch(0.34 0.07 145 / 45%);
+  --sidebar-ring: oklch(0.78 0.21 145);
+  --status-success: oklch(0.84 0.24 145);
+  --status-success-foreground: oklch(0.1 0.02 150);
+  --status-warning: oklch(0.86 0.2 92);
+  --status-warning-foreground: oklch(0.14 0 0);
+  --status-info: oklch(0.84 0.22 145);
+  --status-info-foreground: oklch(0.1 0.02 150);
+  --status-neutral: oklch(0.72 0.15 145);
+  --status-neutral-foreground: oklch(0.11 0.02 150);
+}
